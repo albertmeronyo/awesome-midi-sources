@@ -29,6 +29,7 @@ A curated list of sites with MIDI files on the Web.
 - [MuseData](http://musedata.org/) Library of classical music scores (MIDI, MuseData, Humdrum)
 - [The Josquin Research Project](http://josquin.stanford.edu/) Complete score of polyphonic music from ~1420-1520 (MIDI, Humdrum, MuseData, MusicXML, MEI, ...)
 - [A Johann Sebastian Bach Midi Page](http://bachcentral.com/)
+- [MIDI Player Online](https://midiplayeronline.com/songs/public-domain) Public-domain classical and folk MIDI library with format-0  downloads and local in-browser playback
 
 ## Folk music
  - [Midikaos](https://midikaos.mnstrl.org) ≈3k MIDI files of world music.

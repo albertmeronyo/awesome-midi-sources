@@ -18,6 +18,7 @@ A curated list of sites with MIDI files on the Web.
 - [The MIDI Archive](http://archive.cs.uu.nl/pub/MIDI/), archive of the [Utrecht University](https://www.uu.nl)
 - [Composers Offering MIDI Files on the Net](http://aitech.ac.jp/~ckelly/SMF.html): Links to Sites Maintained by Professional and Amateur Composers
 - [MIDI Links](http://www.music.mcgill.ca/~cmckay/midi.html), collections of links to web pages which contains MIDI material (midi files but also technical references, notes, ...) by [Cory McKay](http://www.music.mcgill.ca/~cmckay), McGill University
+- [Lost MIDI Archive](https://lostmidi.dzhes.app/), a Chinese-language archive documenting early-web MIDI, including credits, historical sources, and recovery notes.
 
 ## Pop-rock
 - [MIDIWORLD](http://www.midiworld.com/) Files downloadable by URL appending ``/download/ID``
